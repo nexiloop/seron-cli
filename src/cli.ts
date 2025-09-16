@@ -115,6 +115,7 @@ program
   .description('Start a chat session with AI')
   .option('-m, --model <model>', 'Specify AI model to use')
   .option('-s, --system <prompt>', 'Set system prompt')
+  .option('-l, --log <file>', 'Log chat to a file')
   .action(chatCommand);
 
 program
@@ -128,6 +129,21 @@ program
   .option('-k, --key <key>', 'Set API key for current model')
   .option('-m, --model <model>', 'Set default model')
   .action(configCommand);
+
+import { spawn } from 'child_process';
+
+program
+  .command('server')
+  .description('Start the Seron AI server')
+  .action(() => {
+    console.log('Starting server with ts-node...');
+    const serverPath = resolve(__dirname, '../server/src/index.ts');
+    const tsNode = spawn('npx', ['ts-node', serverPath], { stdio: 'inherit' });
+
+    tsNode.on('close', (code) => {
+      console.log(`Server process exited with code ${code}`);
+    });
+  });
 
 // Default action - show interactive menu
 program

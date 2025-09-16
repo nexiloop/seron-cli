@@ -1,0 +1,3 @@
+Hello, this is a test file.
+I want to see if the AI can modify it.
+And if the diff is shown correctly.
