@@ -1,9 +1,9 @@
-export { AIService } from './services/ai-service';
-export { ConfigService } from './services/config';
-export { AIModel, ChatMessage, ChatResponse, AVAILABLE_MODELS } from './services/ai-models';
+export { AIService } from './services/ai-service.js';
+export { ConfigService } from './services/config.js';
+export { AIModel, ChatMessage, ChatResponse, AVAILABLE_MODELS } from './services/ai-models.js';
 
 // Re-export commands for programmatic use
-export { setupCommand } from './commands/setup';
-export { chatCommand } from './commands/chat';
-export { modelsCommand } from './commands/models';
-export { configCommand } from './commands/config';
+export { setupCommand } from './commands/setup.js';
+export { chatCommand } from './commands/chat.js';
+export { modelsCommand } from './commands/models.js';
+export { configCommand } from './commands/config.js';

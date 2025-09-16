@@ -95,6 +95,33 @@ Change settings
 - `-k, --key <key>` - Set an API key
 - `-m, --model <model>` - Change default model
 
+### `seron server`
+Start the Seron AI server to use with the web UI.
+
+## Web UI
+
+Seron now includes a web UI to chat with the AI in your browser.
+
+### How to use:
+1.  **Start the server:**
+    ```bash
+    seron server
+    ```
+    The server will start on `http://localhost:3000`.
+
+2.  **Start the web UI:**
+    ```bash
+    cd web
+    npm install
+    npm run dev
+    ```
+    The web UI will be available at `http://localhost:5173`.
+
+3.  **Configure API keys:**
+    - Open the web UI in your browser.
+    - Go to the "Settings" page.
+    - Enter your API keys. They will be stored in your browser's local storage.
+
 ## Real Examples
 
 ### Create a complete Next.js app:
